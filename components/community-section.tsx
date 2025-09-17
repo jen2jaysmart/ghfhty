@@ -9,7 +9,7 @@ export function CommunitySection() {
     {
       name: "X (Twitter)",
       icon: "🐦",
-      url: "https://x.com/LAYERCAKE0",
+      url: "https://x.com/layercakecto",
       description: "Follow us for the latest updates and memes!",
       members: "Growing daily",
     },

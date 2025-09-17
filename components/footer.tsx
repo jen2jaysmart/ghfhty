@@ -39,7 +39,7 @@ export function Footer() {
               The sweetest meme coin on the blockchain. Join our delicious community where every slice counts! 🍰
             </p>
             <div className="flex space-x-4">
-              <Button variant="outline" size="sm" onClick={() => window.open("https://x.com/LAYERCAKE0", "_blank")}>
+              <Button variant="outline" size="sm" onClick={() => window.open("https://x.com/layercakecto", "_blank")}>
                 🐦 Twitter
               </Button>
               <Button
